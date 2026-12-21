@@ -1,0 +1,18 @@
+# 原始资料、飞书发布缓存和本地报告
+/sources/
+/draft_*_folder/
+*.docx
+*.xlsx
+*.ndjson
+# 本地执行与构建
+/runs/
+/build/
+/private/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key

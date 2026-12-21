@@ -1,0 +1,4 @@
+interface:
+  display_name: "模型评测方案与标准"
+  short_description: "按任务制定可执行的模型评测方案与评分标准，覆盖生成式与传统模型并确认关键口径"
+  default_prompt: "使用 $model-evaluation，根据我的业务需求制定评测方案和标准，先确认会影响判分的未知信息。"
